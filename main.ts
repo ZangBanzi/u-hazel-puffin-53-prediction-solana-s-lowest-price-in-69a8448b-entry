@@ -22,4 +22,6 @@ if ([...LINE].length > 180) {
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(out, { recursive: true });
 writeFileSync(join(out, 'entry.txt'), LINE);
+// Echo the prediction so a human running the program by hand sees
+// exactly the text that was entered, character for character.
 console.log(LINE);
